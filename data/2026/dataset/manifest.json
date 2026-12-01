@@ -1,0 +1,705 @@
+{
+    "year": 2026,
+    "baseline_year": 2024,
+    "built_at": "2026-11-14T18:33:11+00:00",
+    "vote411_batch": "data/2026/batches/20261022T201244360248Z",
+    "state_site_batch": "data/2026/state_sites/20261029T220403252970Z",
+    "state_site_parser_version": 2,
+    "record_order": "state-site records first, then Vote411 question-heading records, then Vote411 section records; the s field gives each record's source",
+    "extraction": {
+        "vote411": {
+            "methods": {
+                "ak": "mixed",
+                "al": "mixed",
+                "ar": "mixed",
+                "az": "mixed",
+                "ca": "mixed",
+                "co": "mixed",
+                "ct": "mixed",
+                "de": "mixed",
+                "fl": "mixed",
+                "ga": "mixed",
+                "hi": "section_titles",
+                "ia": "mixed",
+                "id": "mixed",
+                "il": "mixed",
+                "in": "mixed",
+                "ks": "mixed",
+                "ky": "mixed",
+                "la": "mixed",
+                "ma": "section_titles",
+                "md": "section_titles",
+                "me": "mixed",
+                "mi": "mixed",
+                "mn": "mixed",
+                "mo": "section_titles",
+                "ms": "mixed",
+                "mt": "mixed",
+                "nc": "mixed",
+                "nd": "mixed",
+                "ne": "mixed",
+                "nh": "mixed",
+                "nj": "mixed",
+                "nm": "mixed",
+                "nv": "mixed",
+                "ny": "mixed",
+                "oh": "mixed",
+                "ok": "section_titles",
+                "or": "section_titles",
+                "pa": "mixed",
+                "ri": "section_titles",
+                "sc": "mixed",
+                "sd": "mixed",
+                "tn": "section_titles",
+                "tx": "mixed",
+                "ut": "section_titles",
+                "va": "mixed",
+                "vt": "mixed",
+                "wa": "section_titles",
+                "wi": "mixed",
+                "wv": "mixed",
+                "wy": "section_titles"
+            },
+            "method_basis": "Built from the saved Vote411 batch without downloading. A section with question headings gives one record per published question heading (collect_vote411.py). A section without question headings gives one record, with the section title as the question and the section text as the answer (build_dataset.py). A state with both kinds is 'mixed'; a state with only section records is 'section_titles'. Introductions above a section's first question stay in the batch's supporting content files.",
+            "extraction_versions": [
+                4
+            ]
+        },
+        "state": {
+            "method": "general_parser",
+            "parser_version": 2,
+            "method_basis": "parse_state_sites.py: a question is a short block ending in a question mark or labelled Q:, and its answer runs to the next question or non-question heading. Per-page parsers and flags are in the parse report; its record counts are before the non-FAQ rules in settings.toml are applied.",
+            "non_faq_filter": "Records matching settings.toml's non-FAQ rules are left out and listed in dropped_records.json."
+        }
+    },
+    "counts": {
+        "ak": {
+            "state_site": 17,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 54,
+            "vote411_question_records": 38,
+            "vote411_section_records": 16,
+            "total": 71
+        },
+        "al": {
+            "state_site": 20,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 36,
+            "vote411_question_records": 20,
+            "vote411_section_records": 16,
+            "total": 56
+        },
+        "ar": {
+            "state_site": 4,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 48,
+            "vote411_question_records": 33,
+            "vote411_section_records": 15,
+            "total": 52
+        },
+        "az": {
+            "state_site": 13,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 76,
+            "vote411_question_records": 68,
+            "vote411_section_records": 8,
+            "total": 89
+        },
+        "ca": {
+            "state_site": 57,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 72,
+            "vote411_question_records": 63,
+            "vote411_section_records": 9,
+            "total": 129
+        },
+        "co": {
+            "state_site": 123,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 38,
+            "vote411_question_records": 19,
+            "vote411_section_records": 19,
+            "total": 161
+        },
+        "ct": {
+            "state_site": 42,
+            "state_site_dropped_non_faq": 1,
+            "vote411": 56,
+            "vote411_question_records": 41,
+            "vote411_section_records": 15,
+            "total": 98
+        },
+        "de": {
+            "state_site": 78,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 27,
+            "vote411_question_records": 9,
+            "vote411_section_records": 18,
+            "total": 105
+        },
+        "fl": {
+            "state_site": 107,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 73,
+            "vote411_question_records": 65,
+            "vote411_section_records": 8,
+            "total": 180
+        },
+        "ga": {
+            "state_site": 46,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 68,
+            "vote411_question_records": 60,
+            "vote411_section_records": 8,
+            "total": 114
+        },
+        "hi": {
+            "state_site": 13,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 23,
+            "vote411_question_records": 0,
+            "vote411_section_records": 23,
+            "total": 36
+        },
+        "ia": {
+            "state_site": 13,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 23,
+            "vote411_question_records": 2,
+            "vote411_section_records": 21,
+            "total": 36
+        },
+        "id": {
+            "state_site": 37,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 44,
+            "vote411_question_records": 26,
+            "vote411_section_records": 18,
+            "total": 81
+        },
+        "il": {
+            "state_site": 65,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 72,
+            "vote411_question_records": 63,
+            "vote411_section_records": 9,
+            "total": 137
+        },
+        "in": {
+            "state_site": 3,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 46,
+            "vote411_question_records": 28,
+            "vote411_section_records": 18,
+            "total": 49
+        },
+        "ks": {
+            "state_site": 24,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 43,
+            "vote411_question_records": 26,
+            "vote411_section_records": 17,
+            "total": 67
+        },
+        "ky": {
+            "state_site": 28,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 60,
+            "vote411_question_records": 50,
+            "vote411_section_records": 10,
+            "total": 88
+        },
+        "la": {
+            "state_site": 93,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 42,
+            "vote411_question_records": 25,
+            "vote411_section_records": 17,
+            "total": 135
+        },
+        "ma": {
+            "state_site": 13,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 35
+        },
+        "md": {
+            "state_site": 6,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 28
+        },
+        "me": {
+            "state_site": 33,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 75,
+            "vote411_question_records": 67,
+            "vote411_section_records": 8,
+            "total": 108
+        },
+        "mi": {
+            "state_site": 142,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 63,
+            "vote411_question_records": 54,
+            "vote411_section_records": 9,
+            "total": 205
+        },
+        "mn": {
+            "state_site": 22,
+            "state_site_dropped_non_faq": 4,
+            "vote411": 72,
+            "vote411_question_records": 63,
+            "vote411_section_records": 9,
+            "total": 94
+        },
+        "mo": {
+            "state_site": 22,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 44
+        },
+        "ms": {
+            "state_site": 5,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 23,
+            "vote411_question_records": 2,
+            "vote411_section_records": 21,
+            "total": 28
+        },
+        "mt": {
+            "state_site": 12,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 47,
+            "vote411_question_records": 29,
+            "vote411_section_records": 18,
+            "total": 59
+        },
+        "nc": {
+            "state_site": 94,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 78,
+            "vote411_question_records": 70,
+            "vote411_section_records": 8,
+            "total": 172
+        },
+        "nd": {
+            "state_site": 5,
+            "state_site_dropped_non_faq": 1,
+            "vote411": 39,
+            "vote411_question_records": 20,
+            "vote411_section_records": 19,
+            "total": 44
+        },
+        "ne": {
+            "state_site": 10,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 1,
+            "vote411_section_records": 21,
+            "total": 32
+        },
+        "nh": {
+            "state_site": 33,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 53,
+            "vote411_question_records": 43,
+            "vote411_section_records": 10,
+            "total": 86
+        },
+        "nj": {
+            "state_site": 31,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 45,
+            "vote411_question_records": 27,
+            "vote411_section_records": 18,
+            "total": 76
+        },
+        "nm": {
+            "state_site": 67,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 71,
+            "vote411_question_records": 63,
+            "vote411_section_records": 8,
+            "total": 138
+        },
+        "nv": {
+            "state_site": 107,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 69,
+            "vote411_question_records": 60,
+            "vote411_section_records": 9,
+            "total": 176
+        },
+        "ny": {
+            "state_site": 20,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 74,
+            "vote411_question_records": 65,
+            "vote411_section_records": 9,
+            "total": 94
+        },
+        "oh": {
+            "state_site": 16,
+            "state_site_dropped_non_faq": 3,
+            "vote411": 70,
+            "vote411_question_records": 62,
+            "vote411_section_records": 8,
+            "total": 86
+        },
+        "ok": {
+            "state_site": 85,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 107
+        },
+        "or": {
+            "state_site": 19,
+            "state_site_dropped_non_faq": 1,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 41
+        },
+        "pa": {
+            "state_site": 20,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 56,
+            "vote411_question_records": 46,
+            "vote411_section_records": 10,
+            "total": 76
+        },
+        "ri": {
+            "state_site": 17,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 39
+        },
+        "sc": {
+            "state_site": 32,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 56,
+            "vote411_question_records": 47,
+            "vote411_section_records": 9,
+            "total": 88
+        },
+        "sd": {
+            "state_site": 8,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 23,
+            "vote411_question_records": 2,
+            "vote411_section_records": 21,
+            "total": 31
+        },
+        "tn": {
+            "state_site": 49,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 71
+        },
+        "tx": {
+            "state_site": 27,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 70,
+            "vote411_question_records": 62,
+            "vote411_section_records": 8,
+            "total": 97
+        },
+        "ut": {
+            "state_site": 16,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 24,
+            "vote411_question_records": 0,
+            "vote411_section_records": 24,
+            "total": 40
+        },
+        "va": {
+            "state_site": 19,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 73,
+            "vote411_question_records": 64,
+            "vote411_section_records": 9,
+            "total": 92
+        },
+        "vt": {
+            "state_site": 13,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 47,
+            "vote411_question_records": 29,
+            "vote411_section_records": 18,
+            "total": 60
+        },
+        "wa": {
+            "state_site": 47,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 69
+        },
+        "wi": {
+            "state_site": 151,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 67,
+            "vote411_question_records": 57,
+            "vote411_section_records": 10,
+            "total": 218
+        },
+        "wv": {
+            "state_site": 52,
+            "state_site_dropped_non_faq": 1,
+            "vote411": 44,
+            "vote411_question_records": 26,
+            "vote411_section_records": 18,
+            "total": 96
+        },
+        "wy": {
+            "state_site": 52,
+            "state_site_dropped_non_faq": 0,
+            "vote411": 22,
+            "vote411_question_records": 0,
+            "vote411_section_records": 22,
+            "total": 74
+        }
+    },
+    "flagged_pages": [
+        {
+            "state": "ak",
+            "url": "https://www.elections.alaska.gov/voter-information/absentee-and-early-voting/",
+            "flags": [
+                "11 records, well below the 24 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "ak",
+            "url": "https://www.elections.alaska.gov/military-overseas-and-college-voters/",
+            "flags": [
+                "1 records, well below the 5 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "co",
+            "url": "https://www.sos.state.co.us/pubs/elections/FAQs/FAQsMain.html",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 26 FAQ pages on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "ct",
+            "url": "https://portal.ct.gov/sots/election-services/voter-information/party-affiliation",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "ct",
+            "url": "https://portal.ct.gov/sots/election-services/election-day-registration/election-day-registration",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "de",
+            "url": "https://elections.delaware.gov/voter/avr.html",
+            "flags": [
+                "6 records, well below the 14 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "de",
+            "url": "https://elections.delaware.gov/public/faq/",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 6 FAQ pages on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "hi",
+            "url": "https://elections.hawaii.gov/register-to-vote/registration/",
+            "flags": [
+                "1 records, well below the 14 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "hi",
+            "url": "https://elections.hawaii.gov/voting/voters-with-a-felony-conviction/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "hi",
+            "url": "https://elections.hawaii.gov/voting/voters-requiring-assistance/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "hi",
+            "url": "https://elections.hawaii.gov/voting/military-and-overseas-voters/",
+            "flags": [
+                "1 records, well below the 3 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "hi",
+            "url": "https://elections.hawaii.gov/voting/houseless-voter-2/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "hi",
+            "url": "https://elections.hawaii.gov/voting/college-students/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "ia",
+            "url": "https://sos.iowa.gov/voters/military-and-overseas-civilian-voters",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "ia",
+            "url": "https://sos.iowa.gov/elections-and-voting-faqs",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 7 FAQ pages on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "in",
+            "url": "https://www.in.gov/sos/elections/voter-information/register-to-vote/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "in",
+            "url": "https://www.in.gov/sos/elections/voter-information/ways-to-vote/absentee-voting/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "ky",
+            "url": "https://elect.ky.gov/Voters/Pages/Voter-Rights.aspx",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 2 FAQ pages on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "md",
+            "url": "https://elections.maryland.gov/voting/index.html",
+            "flags": [
+                "6 records, well below the 23 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "mi",
+            "url": "https://www.michigan.gov/sos/faqs/elections-and-campaign-finance/election-fact-center",
+            "flags": [
+                "4 records, well below the 24 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "mn",
+            "url": "https://www.sos.mn.gov/elections-voting/register-to-vote/im-homeless/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "mn",
+            "url": "https://www.sos.mn.gov/elections-voting/register-to-vote/i-fear-for-my-personal-safety/",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "nd",
+            "url": "https://www.sos.nd.gov/elections/voter/voting-north-dakota/how-do-i-vote/military-and-overseas-us-citizens",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 1 FAQ page on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "nd",
+            "url": "https://www.sos.nd.gov/elections/voter/voting-north-dakota/how-do-i-vote",
+            "flags": [
+                "1 records, well below the 6 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "nd",
+            "url": "https://www.sos.nd.gov/elections/voter/voting-north-dakota/how-do-i-vote/absentee-voting",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 1 FAQ page on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "nd",
+            "url": "https://www.sos.nd.gov/elections/voter/voting-north-dakota",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 1 FAQ page on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "nh",
+            "url": "https://www.sos.nh.gov/elections/voting-disabilities",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 3 FAQ pages on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "tx",
+            "url": "https://www.votetexas.gov/faq/index.html",
+            "flags": [
+                "27 records, well below the 69 the baseline had for this URL"
+            ]
+        },
+        {
+            "state": "wa",
+            "url": "https://www.sos.wa.gov/elections/voters/helpful-information/voting-assisted-living-facilities",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 22 FAQ pages on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "wa",
+            "url": "https://www.sos.wa.gov/elections/voters/voter-eligibility-resources/felony-convictions-and-voting-rights",
+            "flags": [
+                "No questions on this page. It is a menu: it links to 22 FAQ pages on the same site, and the questions are on those pages (listed under menu_page)"
+            ]
+        },
+        {
+            "state": "ma",
+            "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-early.htm",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        },
+        {
+            "state": "ma",
+            "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-by-mail.htm",
+            "flags": [
+                "No Q&A text found in the saved page; the content may be loaded by JavaScript"
+            ]
+        }
+    ],
+    "parse_report": "state_site_parse_report.json",
+    "dropped_records": "dropped_records.json"
+}
